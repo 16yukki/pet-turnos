@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Turnos</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Turnos</h1>
+
+<form id="turnoForm">
+
+<input
+type="date"
+id="fecha"
+required
+>
+
+<input
+type="time"
+id="hora"
+required
+>
+
+<select id="mascota"></select>
+
+<select id="veterinario"></select>
+
+<button type="submit">
+Reservar Turno
+</button>
+
+</form>
+
+<hr>
+
+<ul id="listaTurnos"></ul>
+
+</div>
+
+<script src="js/turnos.js"></script>
+
+</body>
+</html>
